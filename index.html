@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'self'; object-src 'none'">
+  <title>Liebreich Software — Zero-Egress E-Rechnung (XRechnung 3.0 / ZUGFeRD 2.3) &amp; EU Compliance Open-Source Hub</title>
+  <meta name="description" content="Offizieller GitHub.io Developer- &amp; Compliance-Hub von Liebreich Software: 100% Browser-RAM XRechnung 3.0.2 &amp; ZUGFeRD 2.3 Validator, PHP 8.1+ Composer-Paket für Shopware/WooCommerce, Node CLI, GitHub Action, JetBrains Plugins &amp; MCP Server.">
+  <link rel="canonical" href="https://liebreich-software.github.io/">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Liebreich Software">
+  <meta property="og:title" content="Liebreich Software — Zero-Egress E-Rechnung 2027 &amp; EU Compliance Hub">
+  <meta property="og:description" content="Browser-RAM XRechnung/ZUGFeRD Validator, PHP Composer-Paket, Node CLI, GitHub Action, Python SDK, JetBrains Plugins &amp; MCP Server.">
+  <meta property="og:url" content="https://liebreich-software.github.io/">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
+
+  <header class="lg-nav-glass">
+    <div class="container nav-inner">
+      <a class="brand" href="./">
+        <span class="lg-orb-xs" aria-hidden="true"><span class="lg-orb-core">LS</span></span>
+        <span>Liebreich Software · GitHub Hub</span>
+      </a>
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a class="lg-dock-item" href="./" aria-current="page">Übersicht</a>
+        <a class="lg-dock-item" href="./xrechnung-cli/">Live Browser-Validator</a>
+        <a class="lg-dock-item" href="#php-erp">PHP / Shopware / Woo</a>
+        <a class="lg-dock-item" href="#suite">Compliance Suite</a>
+        <a class="lg-btn-primary lg-btn-accent lg-btn-sm" href="https://liebreichsoftware.com/de/fixpaket-48h.html?paket=erechnung-fix-390&src=ghpages-hub" target="_blank" rel="noopener noreferrer">48h Export-Rescue (390 &euro;)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-pills">
+          <span class="lg-badge"><span class="lg-badge-dot" aria-hidden="true"></span>100% Zero-Egress · 0 Cookies · 0 Tracker</span>
+          <span class="lg-badge lg-badge-accent">01.01.2027 E-Rechnungspflicht DE</span>
+          <span class="lg-badge lg-badge-dark">Strict CSP · Zero JS Hub</span>
+        </div>
+        <h1>Zero-Egress E-Rechnung &amp; EU-Compliance-Tools für Entwickler &amp; Kanzleien</h1>
+        <p class="hero-lead">
+          Deterministische Open-Source-Validatoren für <strong>XRechnung 3.0.2 (UBL 2.1 &amp; CII)</strong>, <strong>ZUGFeRD 2.3 / Factur-X PDF/A-3</strong>,
+          <strong>BFSG / WCAG 2.2</strong> und <strong>NIS2 / DORA</strong> — für Browser-RAM, PHP/Shopware/WooCommerce, Node.js CI, GitHub Actions, Python, JetBrains IDEs und MCP-Agenten.
+        </p>
+
+        <div class="submit-row">
+          <a class="lg-btn-primary lg-btn-accent" href="./xrechnung-cli/">Interaktiven Browser-RAM Validator starten &rarr;</a>
+          <a class="lg-btn-ghost" href="https://github.com/Liebreich-Software/xrechnung-zugferd-php" target="_blank" rel="noopener noreferrer">PHP / Composer Paket (Shopware &amp; Woo)</a>
+          <a class="lg-btn-ghost" href="https://github.com/Liebreich-Software" target="_blank" rel="noopener noreferrer">GitHub Organisation &nearr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="php-erp">
+      <div class="container">
+        <div class="section-head">
+          <span class="lg-badge lg-badge-accent">E-Rechnung 2027 · EN 16931</span>
+          <h2>Produktionsreife XRechnung- &amp; ZUGFeRD-Validatoren ohne Datenabfluss</h2>
+          <p>Einheitliches deterministisches Regelwerk: exakte Integer-Cent-Summen (<code>BR-CO-10/13/15/16</code>), <code>BR-DE-1/2/15/16</code> (strikte <code>PartyTaxScheme</code>- &amp; ISO-7064-Leitweg-ID-Prüfung), IBAN Mod-97, &sect; 19 UStG Kategorie E, ZUGFeRD-MINIMUM-Ablehnung &amp; XXE-Block.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="solid-card">
+            <span class="lg-badge lg-badge-accent">Interaktiv · Browser-RAM</span>
+            <h3>Browser-Validator (XML + PDF/A-3)</h3>
+            <p>Prüft XRechnung-XML und hybride ZUGFeRD-PDFs per Pure-JS FlateDecode lokal im Arbeitsspeicher — inkl. <code>?kanzlei=</code> White-Label-Link für Steuerkanzleien.</p>
+            <a class="lg-btn-primary lg-btn-sm" href="./xrechnung-cli/">Validator öffnen &rarr;</a>
+          </article>
+
+          <article class="solid-card">
+            <span class="lg-badge lg-badge-accent">PHP 8.1+ · Composer</span>
+            <h3>liebreich/xrechnung-zugferd-validator</h3>
+            <p>Zero-Dependency PHP-Paket mit <code>ext-zlib</code> PDF/A-3 Extraktor, SARIF/JUnit CLI &amp; Copy-Paste-Guards für <strong>Shopware 6</strong> &amp; <strong>WooCommerce</strong>.</p>
+            <pre class="code-snippet">composer require liebreich/xrechnung-zugferd-validator</pre>
+            <a href="https://github.com/Liebreich-Software/xrechnung-zugferd-php" target="_blank" rel="noopener noreferrer">Repository &amp; Release v1.0.0 &nearr;</a>
+          </article>
+
+          <article class="solid-card">
+            <span class="lg-badge">Node.js 18+ · CLI</span>
+            <h3>xrechnung-cli</h3>
+            <p>Zero-Install CLI für Stapelprüfung lokaler Ordner (<code>-r</code>) mit SARIF 2.1.0, JUnit XML &amp; JSON für GitLab CI, Jenkins und Bitbucket.</p>
+            <pre class="code-snippet">npx -y github:Liebreich-Software/xrechnung-cli ./invoice.xml</pre>
+            <a href="https://github.com/Liebreich-Software/xrechnung-cli" target="_blank" rel="noopener noreferrer">Repository &amp; Doku &nearr;</a>
+          </article>
+
+          <article class="solid-card">
+            <span class="lg-badge">GitHub Action · CI/CD</span>
+            <h3>xrechnung-en16931-action</h3>
+            <p>Automatischer PR-Gate mit Sticky-Compliance-Badge, Inline-Annotationen und GitHub Code Scanning SARIF.</p>
+            <pre class="code-snippet">uses: Liebreich-Software/xrechnung-en16931-action@v1</pre>
+            <a href="https://github.com/Liebreich-Software/xrechnung-en16931-action" target="_blank" rel="noopener noreferrer">GitHub Action ansehen &nearr;</a>
+          </article>
+
+          <article class="solid-card">
+            <span class="lg-badge">JetBrains Marketplace</span>
+            <h3>PhpStorm / IntelliJ Live Validator</h3>
+            <p>Zero-Egress IDE-Inspektion für XRechnung 3.0 &amp; ZUGFeRD XML direkt beim Entwickeln von ERP-/Shop-Templates.</p>
+            <p>
+              <a href="https://plugins.jetbrains.com/plugin/37588-xrechnung-3-0-zugferd-validator-lite" target="_blank" rel="noopener noreferrer">Lite (Kostenlos) &nearr;</a>
+              &middot;
+              <a href="https://plugins.jetbrains.com/plugin/37131-xrechnung-3-0-zugferd-en-16931-live-validator" target="_blank" rel="noopener noreferrer">Pro Live Validator &nearr;</a>
+            </p>
+          </article>
+
+          <article class="solid-card">
+            <span class="lg-badge">Python &amp; MCP</span>
+            <h3>PyPI SDK &amp; Official MCP Server</h3>
+            <p>Offline E-Rechnungsprüfung plus EU-Compliance-Tools (BFSG, NIS2, VIES/LEI) für Python-Pipelines &amp; KI-Agenten.</p>
+            <pre class="code-snippet">pip install liebreich</pre>
+            <p>
+              <a href="https://pypi.org/project/liebreich/" target="_blank" rel="noopener noreferrer">PyPI &nearr;</a>
+              &middot;
+              <a href="https://www.npmjs.com/package/liebreich-mcp-compliance" target="_blank" rel="noopener noreferrer">npm MCP &nearr;</a>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="suite">
+      <div class="container">
+        <div class="cta-dark-band">
+          <div>
+            <span class="lg-badge lg-badge-dark">48h E-Rechnung Export-Rescue · 0 &euro; Vorkasse</span>
+            <h2>DATEV, Lexware, sevDesk oder Peppol lehnen Ihren Export ab?</h2>
+            <p>Anonymisierte Musterbeleg-Diagnose inkl. korrigiertem XML, offiziellem KoSIT-Prüfbericht und Ursachenliste in 48 Stunden — <strong>390 &euro; Festpreis (Endpreis gemäß &sect; 19 UStG, keine USt.-Ausweisung)</strong>.</p>
+          </div>
+          <a class="lg-btn-primary lg-btn-accent" href="https://liebreichsoftware.com/de/fixpaket-48h.html?paket=erechnung-fix-390&src=ghpages-hub" target="_blank" rel="noopener noreferrer">48h Export-Rescue bestellen &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Liebreich Software · Entwickelt in Deutschland · 0 Cookies · 0 Tracker</span>
+      <div class="footer-links">
+        <a href="./xrechnung-cli/">Browser-Validator</a>
+        <a href="https://liebreichsoftware.com/tools/de/xrechnung-fehler/" target="_blank" rel="noopener noreferrer">Fehlercode-Lexikon</a>
+        <a href="https://liebreichsoftware.com/de/datenschutz/" target="_blank" rel="noopener noreferrer">Datenschutz</a>
+        <a href="https://liebreichsoftware.com/impressum.html" target="_blank" rel="noopener noreferrer">Impressum</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
